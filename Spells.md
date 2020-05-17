@@ -22,6 +22,8 @@ Casting a spell uses essentially the same calculation as learning a spell from a
 
 and the standard deviation is 10. The result is again compared to the spell level, and a greater result means a success and a lower result is failure.
 
+Casting a spell requires an amount of mana equal to five times the spell's level. Failed attempt cost half as much mana.
+
 ## Spell Effects
 ### Cure Light Wounds (Healing 1)
 - Heals the caster *x* hp, where *x* is a normal random variable with standard deviation 10 and mean `50 + 5 * ARC + 5 * proficiency(healing)`, but always at least 10 hp.
