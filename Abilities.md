@@ -7,7 +7,7 @@ Each can range from -9 to +9, with a score of 0 being the score of an average pe
 ## Physical Abilities
 ### Endurance (END)
 END affects the following things:
-- how many HP you get when gaining levels (every level you get an addition 5 * END HP)
+- how many HP you get when gaining levels (every level you get an additional 5 * END HP)
 - how quickly you get hungry (NYI)
 
 ### Power (POW)
@@ -22,7 +22,7 @@ AGI affects the following things:
 
 ### Dexterity (DEX)
 DEX affects the following things:
-- your accuracy (accuracy receives a +DEX modifier)
+- your accuracy with weapons (accuracy receives a +DEX modifier)
 - picking locks (NYI)
 
 ## Magical Abilities
