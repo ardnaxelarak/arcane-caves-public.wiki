@@ -44,4 +44,4 @@ ARC affects the following things:
 ### Tranquility (TRA)
 TRA affects the following things:
 - your ability to resist magical effects (NYI)
-- how much MP you gain on levelling up (NYI)
+- how much MP you gain on levelling up
